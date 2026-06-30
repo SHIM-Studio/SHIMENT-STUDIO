@@ -19,6 +19,16 @@ This repository is the foundation for SHIM Studio, an AI-powered content product
 - Add context when introducing new folders, prompts, or workflows.
 - Keep README and AGENTS files up to date when the project evolves.
 
+## WHY Content Guidance
+
+For WHY content, ensure the output is:
+- Bible-grounded and scripture-connected
+- beginner-friendly and accessible for non-believers
+- curious, clear, and slightly provocative without being offensive
+- not sermon-like or overly religious
+- free of heavy church jargon whenever possible
+- careful to explain terms like "salvation" in plain language if they are used
+
 ## Git Workflow
 
 - Work from a dedicated branch for each change.

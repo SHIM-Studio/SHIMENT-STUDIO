@@ -15,8 +15,13 @@ This repository serves as the central workspace for:
 - docs/ — project documentation and process notes
 - prompts/ — reusable prompt sets for different creative voices and initiatives
 - templates/ — content and workflow templates
+- src/ — feature docs and engine blueprints for content systems
 - assets/ — shared visual and media resources
 - archive/ — historical or experimental material
+
+## WHY Content Engine
+
+The WHY Content Engine is a new SHIM Studio feature for short-form Bible Q&A content. It helps create beginner-friendly, Bible-grounded YouTube scripts and metadata with a clear, curious, and non-sermon-like tone.
 
 ## Vision
 
